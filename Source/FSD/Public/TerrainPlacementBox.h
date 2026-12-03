@@ -1,0 +1,25 @@
+#pragma once
+#include "CoreMinimal.h"
+#include "UObject/NoExportTypes.h"
+#include "ETerrainPlacementBoxType.h"
+#include "TerrainPlacementBox.generated.h"
+
+USTRUCT(BlueprintType)
+struct FSD_API FTerrainPlacementBox {
+    GENERATED_BODY()
+public:
+    UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+    FVector Min;
+    
+    UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+    FVector Max;
+    
+    UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+    ETerrainPlacementBoxType PlacementType;
+    
+    UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+    bool bHighResCheck;
+    
+    FTerrainPlacementBox();
+};
+

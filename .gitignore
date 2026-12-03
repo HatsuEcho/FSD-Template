@@ -1,0 +1,8 @@
+/.vs/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Plugins/**/Intermediate/
+/.vsconfig
+/FSD.sln
+*.pdb

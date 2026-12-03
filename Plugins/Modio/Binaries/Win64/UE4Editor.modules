@@ -1,0 +1,10 @@
+{
+	"BuildId": "17155196",
+	"Modules": 
+	{
+		"Modio": "UE4Editor-Modio.dll",
+		"ModioEx": "UE4Editor-ModioEx.dll",
+		"ModioUI": "UE4Editor-ModioUI.dll",
+		"ModioUICore": "UE4Editor-ModioUICore.dll"
+	}
+}

@@ -1,0 +1,17 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "1.0",
+    "FriendlyName": "DiscordSDK Declaration SDK",
+    "Description": "Reflected declarations and minimal linkage stubs only. No vendor or game implementation.",
+    "Category": "SDK",
+    "CanContainContent": false,
+    "Modules": [
+        {
+            "Name": "DiscordSDK",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ],
+    "Plugins": []
+}

@@ -1,0 +1,32 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "1.0",
+    "FriendlyName": "Modio Declaration SDK",
+    "Description": "Reflected declarations and minimal linkage stubs only. No vendor or game implementation.",
+    "Category": "SDK",
+    "CanContainContent": false,
+    "Modules": [
+        {
+            "Name": "ModioUICore",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        },
+        {
+            "Name": "ModioUI",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        },
+        {
+            "Name": "ModioEx",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        },
+        {
+            "Name": "Modio",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ],
+    "Plugins": []
+}

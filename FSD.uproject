@@ -1,0 +1,39 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "4.27",
+    "Category": "SDK",
+    "Description": "FSD Blueprint declaration SDK; native functions contain linkage stubs only.",
+    "DisableEnginePluginsByDefault": true,
+    "Modules": [
+        { "Name": "FSDEngine", "Type": "Runtime", "LoadingPhase": "PostConfigInit" },
+        { "Name": "FSD", "Type": "Runtime", "LoadingPhase": "Default" },
+        { "Name": "FSDSDKEditor", "Type": "Editor", "LoadingPhase": "Default" }
+    ],
+    "Plugins": [
+        { "Name": "Streamline", "Enabled": true },
+        { "Name": "SimpleUGC", "Enabled": true },
+        { "Name": "PS5_Mock", "Enabled": true },
+        { "Name": "Modio", "Enabled": true },
+        { "Name": "MSDFSupport", "Enabled": true },
+        { "Name": "FSR2", "Enabled": true },
+        { "Name": "FSDRawInput", "Enabled": true },
+        { "Name": "FSDAnsel", "Enabled": true },
+        { "Name": "DiscordSDK", "Enabled": true },
+        { "Name": "DLSS", "Enabled": true },
+        { "Name": "CrossPlatform", "Enabled": true },
+        { "Name": "BlueprintGraphScreenshot", "Enabled": false },
+        { "Name": "PluginBrowser", "Enabled": true },
+        { "Name": "VisualStudioSourceCodeAccess", "Enabled": true },
+        { "Name": "ContentBrowserAssetDataSource", "Enabled": true },
+        { "Name": "ContentBrowserClassDataSource", "Enabled": true },
+        { "Name": "ContentBrowserFileDataSource", "Enabled": true },
+        { "Name": "AnimationSharing", "Enabled": true },
+        { "Name": "AISupport", "Enabled": true },
+        { "Name": "Niagara", "Enabled": true },
+        { "Name": "OnlineSubsystemUtils", "Enabled": true },
+        { "Name": "OnlineSubsystemNull", "Enabled": true },
+        { "Name": "ExampleDeviceProfileSelector", "Enabled": true },
+        { "Name": "CableComponent", "Enabled": true },
+        { "Name": "Synthesis", "Enabled": true }
+    ]
+}
